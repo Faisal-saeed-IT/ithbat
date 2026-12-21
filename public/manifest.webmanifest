@@ -1,0 +1,83 @@
+{
+  "name": "إثبات",
+  "short_name": "إثبات",
+  "description": "فاتورة مبيعات وإقرار استلام تساعد التاجر على توثيق المبيعات المدفوعة بالتحويل البنكي",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/?app=1",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fdfdfb",
+  "theme_color": "#1d2a57",
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "id": "/?app=1",
+  "categories": [
+    "business",
+    "finance",
+    "productivity"
+  ],
+  "launch_handler": {
+    "client_mode": "focus-existing"
+  },
+  "shortcuts": [
+    {
+      "name": "فاتورة جديدة",
+      "url": "/?app=1&go=new",
+      "icons": [
+        {
+          "src": "/icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "السجل",
+      "url": "/?app=1&go=list",
+      "icons": [
+        {
+          "src": "/icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/screenshots/new.png",
+      "sizes": "390x760",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "فاتورة جديدة"
+    },
+    {
+      "src": "/screenshots/help.png",
+      "sizes": "390x760",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "لو لقيت قروشك محجوزة"
+    },
+    {
+      "src": "/screenshots/wide.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "إثبات على الحاسوب"
+    }
+  ]
+}
